@@ -1,7 +1,7 @@
 # Firuzjon Muydinov
 
-PhD in Pedagogical Sciences, Associate Professor (dotsent)
-Head of the Department of Biomedical Engineering, Biophysics and Information Technologies
+PhD in Pedagogical Sciences, Associate Professor (dotsent)<br>
+Head of the Department of Biomedical Engineering, Biophysics and Information Technologies<br>
 Fergana Medical Institute of Public Health, Uzbekistan
 
 ## Research interests
